@@ -9,7 +9,7 @@ import MusicButton from './components/MusicButton';
 import type {MusicHandle} from './components/MusicButton';
 
 const PHOTOS = photosData as Photo[];
-const COVER_SRC = '83-em-ngoi-tren-goi-do.webp';
+const COVER_SRC = '16-mot-cai-hon-ban-gau.webp';
 
 export default function App() {
   const [opened, setOpened] = useState(false);
